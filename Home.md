@@ -18,7 +18,7 @@
 ***
 
 ### Class Resources
-[Course Outline (Google Doc)](https://docs.google.com/document/d/1vPsIbCeiEIubtzXsKm5C3mQTIbbgBx2n-fEz9baQ_KU/edit?usp=sharing) <br>
+[Course Outline (Google Doc)](https://docs.google.com/document/d/1jAEnkjC6TPjqeRr7JyR2aEvpTgk8tu-C1sV8uGulfkc/edit#) <br>
 ["The Door Problem" by Liz England](http://www.lizengland.com/blog/2014/04/the-door-problem/)<br>
 
 ### Software Resources
