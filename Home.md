@@ -16,10 +16,21 @@
 1. Make an [Itch.io](https://https://itch.io/register) account
 
 ***
-****
-***
 
-## RESOURCES
+### Class Resources
+[Course Outline (Google Doc)](https://docs.google.com/document/d/1vPsIbCeiEIubtzXsKm5C3mQTIbbgBx2n-fEz9baQ_KU/edit?usp=sharing) <br>
+["The Door Problem" by Liz England](http://www.lizengland.com/blog/2014/04/the-door-problem/)<br>
+
+### Software Resources
+[Unity 2019.2 Personal](https://unity3d.com/get-unity/download)  Install using UNITY HUB.  **Include WEBGL functionality in your installation.**<br>
+[Blender 2.8](https://builder.blender.org/download/)
+[Visual Studio Code](https://code.visualstudio.com/) Lightweight, flexible code editing that hooks into Unity's API (in most cases).  
+[C# Dev Pack (works with VS Code](https://www.microsoft.com/en-us/download/confirmation.aspx?id=56119) Hooks VSCode into Unity.<br>
+[Gimp](https://www.gimp.org/)  Free Photo & Image Manipulation<br>
+[Krita](https://krita.org/en/)  Free Painting Tool<br>
+[Audacity](https://www.audacityteam.org/)  Free Audio Editing Tool<br>
+[Instant Meshes (Retopology)](https://github.com/wjakob/instant-meshes)<br>
+[Substance Painter (3D Painting Tool)](https://www.allegorithmic.com/products/substance-painter) <br>
 
 ### Quick Info
 - [How To Upload Your Game To Itch.io via WebGL](https://docs.google.com/presentation/d/1QftsyvJcZOqQ2Gj3yvnNYLYK0187NpRHPtRa43u12Pw/edit?usp=sharing)
@@ -34,6 +45,7 @@
 - [Game Programming Patterns](http://gameprogrammingpatterns.com) - Most of the content in this book is too specific and beyond the scope of this class, but I add it here if you're curious.
 - [WikiWikiWeb](http://wiki.c2.com/?WikiWikiWeb) - The first and original Wiki, created by a bunch of nerds to talk about nerdy programming things
   - See: [DesignPatternsBook](http://wiki.c2.com/?DesignPatternsBook)
+- [Unity 50 Best Practices (annotated)](https://docs.google.com/document/d/1knxU1ZkpMxn030CFPBQmJ7w2IOpy4jAn5X4ssTqret0/edit?usp=sharing)
 
 ### Community Answers
 
