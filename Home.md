@@ -1,23 +1,17 @@
 # Do the following before the first day of class
 
-1. [Join the Slack](https://join.slack.com/t/intermediategamedev18/shared_invite/enQtMzAxOTkzOTQ0Mzc0LTVkNDA3YTU4YmJkZTFiNTU0OWM4N2Y5YjViYzBmYzI4NGJmZjE1MjNmZjM4OTZkOTEwNDQ3NjdmNWQwZWQzNjU)
+1. [Join the Slack](https://join.slack.com/t/nyugamecenter/shared_invite/enQtNzQ0ODcwNjMxNjQ4LTBkM2FkYjA2YzE3NmRmNGM4MzU0MGE4YWI3N2QyZmFiYmExNjc3NGMwMmNkOGNkY2RhNGRlZTUzZjM1ZGFlNDQ)
     - Use your @nyu.edu email address to sign up
-    - I will use this for class communications
     - [Download the desktop or mobile client](https://slack.com/downloads)
 1. [Download Unity](https://store.unity.com/download?ref=personal)
-    - You should be using version `2017.3`
+    - You should be using version `2019.2`
       - Make sure to install WebGL build support
-1. [Create a JetBrains student account](https://www.jetbrains.com/student/)
-    - Make sure to sign up using your @nyu.edu email
-1. [Download JetBrains Rider](https://www.jetbrains.com/rider/)
-    - You should be using version `2017.3`
 1. [Download SourceTree](https://www.sourcetreeapp.com)
     - You will need to make an account
     - Connect your GitHub account after you install the app
-    - Latest version is `2.7`
 1. Make a GitHub account
     - Star this repository
-1. Make an [Itch.io](Itch.io) account
+1. Make an [Itch.io](https://https://itch.io/register) account
 
 ## RESOURCES
 
@@ -25,7 +19,6 @@
 
 - [Unity cheat sheet](http://radiatoryang.github.io/unity-cheat-sheet/) by Robert Yang and Ramsey Nasser
 - [Catlike Coding](http://catlikecoding.com/unity/tutorials/) has many well written tutorials. The tutorials on rendering and hex grids are especially good.
-- [P4Merge](https://www.perforce.com/downloads/visual-merge-tool) - The (free) Perforce merge tool, P4Merge is hidden in the installer for the Perforce suite. It is the best standalone merge/diff tool available.
 
 ### References
 
