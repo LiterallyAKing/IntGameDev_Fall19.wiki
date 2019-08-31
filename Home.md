@@ -1,7 +1,9 @@
 # Do the following before the first day of class
 
 1. [Join the Slack](https://join.slack.com/t/nyugamecenter/shared_invite/enQtNzQ0ODcwNjMxNjQ4LTBkM2FkYjA2YzE3NmRmNGM4MzU0MGE4YWI3N2QyZmFiYmExNjc3NGMwMmNkOGNkY2RhNGRlZTUzZjM1ZGFlNDQ)
+    - we will use this to communicate instead of e-mail
     - Use your @nyu.edu email address to sign up
+    - Use your real name (first & last), much easier to tell who you are versus _SoraRules02_
     - [Download the desktop or mobile client](https://slack.com/downloads)
 1. [Download Unity](https://store.unity.com/download?ref=personal)
     - You should be using version `2019.2`
