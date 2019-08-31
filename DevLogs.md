@@ -4,15 +4,25 @@
 - Make sure you set the project to public
 - Use the devlog feature in the dashboard -- don't upload files
 
-## LINKS ###
+### LINKS ###
 Gabi Dias: 
+
 Stephanie Mai Farn: 
+
 Hank Feng: 
+
 Santiago Olivier Fernandez: 
+
 Jordan Trevor Grayson: 
+
 Geneva Heyward: 
+
 Arjun Jaishankar: 
+
 Dayoon Lee: 
+
 Alekai McAdam: 
+
 Philip Park: 
+
 Ethan Thomas Zarov:  
