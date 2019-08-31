@@ -5,7 +5,7 @@
     - [Download the desktop or mobile client](https://slack.com/downloads)
 1. [Download Unity](https://store.unity.com/download?ref=personal)
     - You should be using version `2019.2`
-      - Make sure to install WebGL build support
+    - Make sure to install WebGL build support
 1. [Download SourceTree](https://www.sourcetreeapp.com)
     - You will need to make an account
     - Connect your GitHub account after you install the app
