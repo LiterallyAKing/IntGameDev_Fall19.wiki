@@ -15,10 +15,14 @@
     - Star this repository
 1. Make an [Itch.io](https://https://itch.io/register) account
 
+***
+****
+***
+
 ## RESOURCES
 
 ### Quick Info
-
+- [How To Upload Your Game To Itch.io via WebGL](https://docs.google.com/presentation/d/1QftsyvJcZOqQ2Gj3yvnNYLYK0187NpRHPtRa43u12Pw/edit?usp=sharing)
 - [Unity cheat sheet](http://radiatoryang.github.io/unity-cheat-sheet/) by Robert Yang and Ramsey Nasser
 - [Catlike Coding](http://catlikecoding.com/unity/tutorials/) has many well written tutorials. The tutorials on rendering and hex grids are especially good.
 
