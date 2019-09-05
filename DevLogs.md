@@ -1,5 +1,5 @@
  ### HOW TO MAKE YOUR DEVLOG PAGE
-- Make a new project, and title it with your name, eg, "Devlog: Alexander"
+- On Itch.io, make a new project, and title it with your name, eg, "Devlog: Alexander"
 - you are expected to update and maintain this devlog every week
 - Make sure you set the project to public
 - Use the devlog feature in the dashboard -- don't upload files
