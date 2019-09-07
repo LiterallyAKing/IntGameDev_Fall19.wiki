@@ -19,6 +19,8 @@ Geneva Heyward:
 
 Arjun Jaishankar: 
 
+Lingyi Ju:
+
 Dayoon Lee: 
 
 Alekai McAdam: 
