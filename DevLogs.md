@@ -23,7 +23,7 @@ Lingyi Ju:
 
 Dayoon Lee: 
 
-Alekai McAdam: 
+Alekai McAdam: https://alekaim.itch.io/int-game-devlog
 
 Philip Park: 
 
