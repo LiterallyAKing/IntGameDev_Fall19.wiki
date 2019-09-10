@@ -15,7 +15,7 @@ Santiago Olivier Fernandez:
 
 Jordan Trevor Grayson: 
 
-Geneva Heyward: 
+Geneva Heyward: https://gensuta.itch.io/int-devlog/devlog/99331/devlog-1-the-door-problem
 
 Arjun Jaishankar: 
 
