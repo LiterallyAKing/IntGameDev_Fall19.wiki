@@ -25,6 +25,6 @@ Dayoon Lee:
 
 Alekai McAdam: https://alekaim.itch.io/int-game-devlog
 
-Philip Park: 
+Philip Park: https://philippark0203.itch.io/my-intermediate-game-devlog/devlog/98520/devlog-1-the-door-problem
 
 Ethan Thomas Zarov:  
