@@ -17,7 +17,7 @@
  ***
 
 **Post Your ASSIGNMENT WEBGL PAGE BELOW**
-Gabi Dias:https://sskelpie.itch.io/week-1-intergamedev-stpauls
+Gabi Dias: https://sskelpie.itch.io/week-1-intergamedev-stpauls
 
 Stephanie Mai Farn: 
 
