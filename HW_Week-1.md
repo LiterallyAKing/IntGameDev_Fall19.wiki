@@ -37,6 +37,6 @@ Dayoon Lee: https://dayoon.itch.io/afterclass
 
 Alekai McAdam: https://alekaim.itch.io/nyc-scene
 
-Philip Park: 
+Philip Park: https://philippark0203.itch.io/nyc-location
 
 Ethan Thomas Zarov:  
