@@ -35,7 +35,7 @@ Chloe Ju:https://chloeju.itch.io/introgamedev-wk1
 
 Dayoon Lee: 
 
-Alekai McAdam: 
+Alekai McAdam: https://alekaim.itch.io/nyc-scene
 
 Philip Park: 
 
