@@ -33,7 +33,7 @@ Arjun Jaishankar: https://asj397.itch.io/room-with-a-view
 
 Chloe Ju:https://chloeju.itch.io/introgamedev-wk1
 
-Dayoon Lee: 
+Dayoon Lee: https://dayoon.itch.io/afterclass
 
 Alekai McAdam: https://alekaim.itch.io/nyc-scene
 
