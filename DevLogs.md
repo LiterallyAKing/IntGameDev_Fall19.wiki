@@ -13,7 +13,7 @@ Hank Feng: https://hank-feng.itch.io/devlog/devlog/99367/devlog-1-the-door-probl
 
 Santiago Olivier Fernandez: 
 
-Jordan Trevor Grayson: 
+Jordan Trevor Grayson: https://jordangrayson.itch.io/my-intermediate-game-devlog
 
 Geneva Heyward: https://gensuta.itch.io/int-devlog/devlog/99331/devlog-1-the-door-problem
 
