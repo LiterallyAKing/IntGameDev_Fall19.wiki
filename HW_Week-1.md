@@ -29,7 +29,7 @@ Jordan Trevor Grayson:
 
 Geneva Heyward: https://gensuta.itch.io/the-highline-but-parappas-there
 
-Arjun Jaishankar: 
+Arjun Jaishankar: https://asj397.itch.io/room-with-a-view
 
 Chloe Ju:https://chloeju.itch.io/introgamedev-wk1
 
