@@ -25,7 +25,7 @@ Hank Feng: https://hank-feng.itch.io/myroom
 
 Santiago Olivier Fernandez: https://sanfer.itch.io/building-chysler
 
-Jordan Trevor Grayson: 
+Jordan Trevor Grayson: https://jordangrayson.itch.io/brooklyn-bridge-primitives
 
 Geneva Heyward: https://gensuta.itch.io/the-highline-but-parappas-there
 
