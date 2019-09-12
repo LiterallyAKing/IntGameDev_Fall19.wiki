@@ -21,7 +21,7 @@ Arjun Jaishankar: https://asj397.itch.io/devlog-arjun
 
 Lingyi Ju:
 
-Dayoon Lee: 
+Dayoon Lee: https://dayoon.itch.io/daylee-devlog
 
 Alekai McAdam: https://alekaim.itch.io/int-game-devlog
 
