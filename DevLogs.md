@@ -17,7 +17,7 @@ Jordan Trevor Grayson:
 
 Geneva Heyward: https://gensuta.itch.io/int-devlog/devlog/99331/devlog-1-the-door-problem
 
-Arjun Jaishankar: 
+Arjun Jaishankar: https://asj397.itch.io/devlog-arjun
 
 Lingyi Ju:
 
