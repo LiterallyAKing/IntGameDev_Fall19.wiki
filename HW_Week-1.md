@@ -19,7 +19,7 @@
 **Post Your ASSIGNMENT WEBGL PAGE BELOW**
 Gabi Dias: https://sskelpie.itch.io/week-1-intergamedev-stpauls
 
-Stephanie Mai Farn: 
+Stephanie Mai Farn: https://sfarn.itch.io/assignment-1
 
 Hank Feng: https://hank-feng.itch.io/myroom
 
