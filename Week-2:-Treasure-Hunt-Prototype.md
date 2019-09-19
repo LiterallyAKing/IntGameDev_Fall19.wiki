@@ -22,7 +22,7 @@ write 100+ words total, answering the following:
 paste links to itch.io WebGL player:
 ***
 
-Gabi Dias: 
+Gabi Dias: https://sskelpie.itch.io/week2-intergamedev-grocery-hunt
 
 Stephanie Mai Farn: 
 
