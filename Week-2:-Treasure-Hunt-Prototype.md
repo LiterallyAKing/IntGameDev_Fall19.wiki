@@ -36,7 +36,7 @@ Geneva Heyward: https://gensuta.itch.io/camillas-notebook
 
 Arjun Jaishankar: https://asj397.itch.io/fantasy-sailing-treasure-hunt
 
-Chloe Ju: 
+Chloe Ju: chloeju.itch.io/dev_wk2
 
 Dayoon Lee: https://dayoon.itch.io/finding
 
