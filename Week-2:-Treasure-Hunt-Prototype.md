@@ -32,7 +32,7 @@ Santiago Olivier Fernandez:
 
 Jordan Trevor Grayson: 
 
-Geneva Heyward: 
+Geneva Heyward: https://gensuta.itch.io/camillas-notebook
 
 Arjun Jaishankar: https://asj397.itch.io/fantasy-sailing-treasure-hunt
 
