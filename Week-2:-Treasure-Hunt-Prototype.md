@@ -28,7 +28,7 @@ Stephanie Mai Farn:
 
 Hank Feng: https://hank-feng.itch.io/inter-game-dev-week-2-treasure-hunt
 
-Santiago Olivier Fernandez: 
+Santiago Olivier Fernandez: https://sanfer.itch.io/treasure-hunt
 
 Jordan Trevor Grayson: https://jordangrayson.itch.io/satellite-data-hunt
 
