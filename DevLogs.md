@@ -9,7 +9,7 @@ Gabi Dias:
 
 Stephanie Mai Farn: https://sfarn.itch.io/intermediate-gamedev-log
 
-Hank Feng: https://hank-feng.itch.io/devlog/devlog/99367/devlog-1-the-door-problem
+Hank Feng: https://hank-feng.itch.io/devlog
 
 Santiago Olivier Fernandez: 
 
