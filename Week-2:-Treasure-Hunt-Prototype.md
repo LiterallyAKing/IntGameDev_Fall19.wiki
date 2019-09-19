@@ -26,7 +26,7 @@ Gabi Dias: https://sskelpie.itch.io/week2-intergamedev-grocery-hunt
 
 Stephanie Mai Farn: 
 
-Hank Feng: 
+Hank Feng: https://hank-feng.itch.io/inter-game-dev-week-2-treasure-hunt
 
 Santiago Olivier Fernandez: 
 
