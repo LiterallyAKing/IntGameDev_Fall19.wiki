@@ -44,4 +44,4 @@ Alekai McAdam:
 
 Philip Park: https://philippark0203.itch.io/finding-mate
 
-Ethan Thomas Zarov: 
+Ethan Thomas Zarov: https://ethanz.itch.io/butterflyhunt
