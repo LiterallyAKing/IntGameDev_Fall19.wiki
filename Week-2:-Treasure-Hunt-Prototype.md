@@ -30,7 +30,7 @@ Hank Feng: https://hank-feng.itch.io/inter-game-dev-week-2-treasure-hunt
 
 Santiago Olivier Fernandez: 
 
-Jordan Trevor Grayson: 
+Jordan Trevor Grayson: https://jordangrayson.itch.io/satellite-data-hunt
 
 Geneva Heyward: https://gensuta.itch.io/camillas-notebook
 
@@ -45,4 +45,3 @@ Alekai McAdam:
 Philip Park: https://philippark0203.itch.io/finding-mate
 
 Ethan Thomas Zarov: 
-
