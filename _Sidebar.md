@@ -3,6 +3,7 @@
 # Assignments
 * [Week 1: Make a 3D Scene](https://github.com/LiterallyAKing/IntGameDev_Fall19/wiki/HW_Week-1)
 * [Week 2: Treasure Hunt Prototype](https://github.com/LiterallyAKing/IntGameDev_Fall19/wiki/Week-2:-Treasure-Hunt-Prototype)
+* [Week 3: Rube Goldberg Machine](https://github.com/LiterallyAKing/IntGameDev_Fall19/wiki/Week-3:-Make-a-Rube-Goldberg-Machine)
 
 # Projects
 
