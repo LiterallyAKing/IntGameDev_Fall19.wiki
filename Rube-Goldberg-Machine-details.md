@@ -62,6 +62,7 @@ Update:
 
 ## formal requirements
 - Your machine should begin when we press [SPACE]
+- The whole 'machine' should have 7 phases / stages
 - you must have at least 3 camera changes, using physics triggers (see Step 2)
 - model at least four (4) 3D objects in Blender (slides? funnels? holes? ramps?)
 - there should be some kind of finale, activated by a physics trigger
