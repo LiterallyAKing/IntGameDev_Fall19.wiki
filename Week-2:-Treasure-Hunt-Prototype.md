@@ -40,7 +40,7 @@ Chloe Ju: https://chloeju.itch.io/dev-wk2
 
 Dayoon Lee: https://dayoon.itch.io/finding
 
-Alekai McAdam: 
+Alekai McAdam: https://alekaim.itch.io/treasure-hunt
 
 Philip Park: https://philippark0203.itch.io/finding-mate
 
