@@ -19,7 +19,7 @@ Geneva Heyward: https://gensuta.itch.io/int-devlog/devlog/99331/devlog-1-the-doo
 
 Arjun Jaishankar: https://asj397.itch.io/devlog-arjun
 
-Lingyi Ju:
+Chloe Ju:https://chloeju.itch.io/chloejudevlog
 
 Dayoon Lee: https://dayoon.itch.io/daylee-devlog
 
