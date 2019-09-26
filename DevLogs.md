@@ -11,7 +11,7 @@ Stephanie Mai Farn: https://sfarn.itch.io/intermediate-gamedev-log
 
 Hank Feng: https://hank-feng.itch.io/devlog
 
-Santiago Olivier Fernandez: 
+Santiago Olivier Fernandez: https://sanfer.itch.io/devlog-01
 
 Jordan Trevor Grayson: https://jordangrayson.itch.io/my-intermediate-game-devlog
 
