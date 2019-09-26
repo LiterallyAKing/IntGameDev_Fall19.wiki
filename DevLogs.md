@@ -5,7 +5,7 @@
 - Use the devlog feature in the dashboard -- don't upload files
 
 ### LINKS ###
-Gabi Dias: 
+Gabi Dias: https://sskelpie.itch.io/intermediate-game-dev-log
 
 Stephanie Mai Farn: https://sfarn.itch.io/intermediate-gamedev-log
 
