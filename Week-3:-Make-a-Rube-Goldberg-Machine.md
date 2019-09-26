@@ -20,6 +20,8 @@ add links to Rube Goldberg WebGL players below
 ***
 Arjun Jaishankar: https://asj397.itch.io/rubegoldbergclass3
 
+Jordan Grayson: https://jordangrayson.itch.io/rubeatthebeach
+
 Philip Park: https://philippark0203.itch.io/random-goldberg
 
 Santiago Fernández: https://sanfer.itch.io/rube-machine
