@@ -35,3 +35,5 @@ Geneva Heyward: https://gensuta.itch.io/a-traveling-kiss
 Hank Feng: https://hank-feng.itch.io/rube-goldberg-machine
 
 Stephanie Farn https://sfarn.itch.io/rube-goldberg
+
+Ethan Zarov: https://ethanz.itch.io/rube-goldberg
