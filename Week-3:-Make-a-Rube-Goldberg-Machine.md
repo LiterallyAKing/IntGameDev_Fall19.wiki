@@ -18,4 +18,6 @@
 ***
 add links to Rube Goldberg WebGL players below
 ***
+Philip Park: https://philippark0203.itch.io/random-goldberg
+
 Santiago Fernández: https://sanfer.itch.io/rube-machine
