@@ -1,4 +1,4 @@
-# MIDTERM: AUTOBIO GAME, due Oct 21
+# MIDTERM: AUTOBIO GAME, due Oct 24
 - choose a memory, moment, or aspect of your real life / daily routine / identity
 - keep it small (you have 3 weeks), keep it short (1-4 minutes long)
 - must have 1 interaction / mechanic / verb other than basic movement (e.g. jump, pick-up, sing, dance, hide, etc.)
