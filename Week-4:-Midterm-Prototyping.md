@@ -12,10 +12,10 @@
 - TERRAIN TOOL IS BANNED, UNITY STANDARD ASSETS ARE BANNED... you must write the majority of the code and make the majority of 3D assets
 
 Example Finished Projects (these all took ~a month to make)
-https://lukebrockmann.itch.io/airport-anarchy
-https://dataecto.itch.io/mind-cleaning
-https://annamariakoshy.itch.io/midterm-game
-https://azhcreates.itch.io/mental-checklist
+* https://lukebrockmann.itch.io/airport-anarchy
+* https://dataecto.itch.io/mind-cleaning
+* https://annamariakoshy.itch.io/midterm-game
+* https://azhcreates.itch.io/mental-checklist
 
 
 ## WEEK 4: MIDTERM MILESTONE 1, due Oct 3
