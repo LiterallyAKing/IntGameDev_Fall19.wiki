@@ -11,6 +11,13 @@
 - must maintain a Git repo on GitHub and update it each week, or I will give you a lower midterm grade
 - TERRAIN TOOL IS BANNED, UNITY STANDARD ASSETS ARE BANNED... you must write the majority of the code and make the majority of 3D assets
 
+Example Finished Projects (these all took ~a month to make)
+https://lukebrockmann.itch.io/airport-anarchy
+https://dataecto.itch.io/mind-cleaning
+https://annamariakoshy.itch.io/midterm-game
+https://azhcreates.itch.io/mental-checklist
+
+
 ## WEEK 4: MIDTERM MILESTONE 1, due Oct 3
 ### devlog 4, read ["how to do a gamejam" by Michael Brough](http://mightyvision.blogspot.com/2013/04/how-to-do-game-jam.html)
 - which of Michael Brough's steps seem most important to you? why?
