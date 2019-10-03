@@ -71,3 +71,5 @@ https://github.com/sfarn/Intemmediate-Gamedev-Midterm.git
 Ethan Zarov: 
 
 Dayoon Lee:
+
+Alekai McAdam: https://github.com/atmcadam17/game-dev-midterm
