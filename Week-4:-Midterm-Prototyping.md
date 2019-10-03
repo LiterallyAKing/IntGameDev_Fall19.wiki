@@ -51,6 +51,8 @@ https://sskelpie.itch.io/midterm-project-proto
 https://github.com/SSKelpie/Midterm_Project_Fall19
 
 Geneva Heyward: 
+https://gensuta.itch.io/p3rs0n4
+https://github.com/gensuta/IntGameDev19Midterm
 
 Hank Feng: 
 https://hank-feng.itch.io/autobiography
