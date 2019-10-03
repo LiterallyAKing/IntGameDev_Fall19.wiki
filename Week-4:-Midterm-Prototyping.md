@@ -52,6 +52,7 @@ Santiago Fernández:
 Chloe Ju:
 https://chloeju.itch.io/gamedevwk5
 https://github.com/ChloeJu/gameDev_Midterm
+
 Gabi Dias: 
 https://sskelpie.itch.io/midterm-project-proto
 https://github.com/SSKelpie/Midterm_Project_Fall19
