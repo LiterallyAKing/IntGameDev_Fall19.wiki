@@ -47,6 +47,8 @@ Santiago Fernández:
 Chloe Ju:https: 
 
 Gabi Dias: 
+https://sskelpie.itch.io/midterm-project-proto
+https://github.com/SSKelpie/Midterm_Project_Fall19
 
 Geneva Heyward: 
 
