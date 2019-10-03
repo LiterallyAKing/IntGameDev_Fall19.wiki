@@ -71,6 +71,6 @@ https://github.com/sfarn/Intemmediate-Gamedev-Midterm.git
 
 Ethan Zarov: 
 
-Dayoon Lee:
+Dayoon Lee: https://github.com/dynopa/AutoBioGame_Midterm
 
 Alekai McAdam: https://github.com/atmcadam17/game-dev-midterm
