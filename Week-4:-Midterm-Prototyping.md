@@ -38,6 +38,7 @@ add links to (1) WebGL prototype, (2) your GitHub repo
 
 Arjun Jaishankar: 
 https://asj397.itch.io/interdev-midtern
+https://github.com/Arjunj99/InterDevelopmentMidterm
 
 Jordan Grayson:
 https://jordangrayson.itch.io/intrdev-midterm-prototypes
