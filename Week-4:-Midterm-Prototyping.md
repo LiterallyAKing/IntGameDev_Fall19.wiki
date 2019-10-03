@@ -60,6 +60,8 @@ https://hank-feng.itch.io/autobiography
 https://github.com/hankf007/actualauto
 
 Stephanie Farn: 
+https://sfarn.itch.io/midterm-week-1
+https://github.com/sfarn/Intemmediate-Gamedev-Midterm.git
 
 Ethan Zarov: 
 
