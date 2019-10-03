@@ -44,6 +44,8 @@ https://jordangrayson.itch.io/intrdev-midterm-prototypes
 https://github.com/jrdngrysn/IntrDevMidterm
 
 Philip Park: 
+https://philippark0203.itch.io/midterm-prototype
+https://github.com/ppark3/Midterm-Project
 
 Santiago Fernández: 
 
