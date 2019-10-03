@@ -48,6 +48,8 @@ https://philippark0203.itch.io/midterm-prototype
 https://github.com/ppark3/Midterm-Project
 
 Santiago Fernández: 
+https://sanfer.itch.io/prototype-midterm
+https://github.com/SantiagoFer220/HikingMidterm
 
 Chloe Ju:
 https://chloeju.itch.io/gamedevwk5
