@@ -76,4 +76,4 @@ Ethan Zarov:
 
 Dayoon Lee: https://github.com/dynopa/AutoBioGame_Midterm
 
-Alekai McAdam: https://github.com/atmcadam17/game-dev-midterm
+Alekai McAdam: https://github.com/atmcadam17/game-dev-midterm / https://alekaim.itch.io/dog-game-prototype
