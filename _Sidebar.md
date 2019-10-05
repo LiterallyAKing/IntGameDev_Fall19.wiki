@@ -5,6 +5,7 @@
 * [Week 2: Treasure Hunt Prototype](https://github.com/LiterallyAKing/IntGameDev_Fall19/wiki/Week-2:-Treasure-Hunt-Prototype)
 * [Week 3: Rube Goldberg Machine](https://github.com/LiterallyAKing/IntGameDev_Fall19/wiki/Week-3:-Make-a-Rube-Goldberg-Machine)
 * [Week 4: Midterm Prototype](https://github.com/LiterallyAKing/IntGameDev_Fall19/wiki/Week-4:-Midterm-Prototyping)
+* [Week 5: Midterm Progress](https://github.com/LiterallyAKing/IntGameDev_Fall19/wiki/Week-5:-Midterm-Progress)
 
 # FAQ
 [Git & Sourcetree Guide](https://github.com/LiterallyAKing/IntGameDev_Fall19/blob/master/GitHub%20%2B%20Unity%20%2B%20SourceTree%2C%20Part%201.pdf)
