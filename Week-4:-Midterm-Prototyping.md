@@ -66,7 +66,7 @@ https://github.com/gensuta/IntGameDev19Midterm
 
 Hank Feng: 
 https://hank-feng.itch.io/autobiography
-https://github.com/hankf007/actualauto
+https://github.com/hankf007/usethisauto
 
 Stephanie Farn: 
 https://sfarn.itch.io/midterm-week-1
