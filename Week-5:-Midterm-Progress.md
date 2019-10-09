@@ -59,4 +59,4 @@ Ethan Zarov:
 
 Dayoon Lee: 
 
-Alekai McAdam: 
+Alekai McAdam: https://alekaim.itch.io/midterm-prototype-2
