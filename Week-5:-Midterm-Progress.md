@@ -41,7 +41,7 @@ Arjun Jaishankar:
 
 Jordan Grayson:
 
-Philip Park: 
+Philip Park:
 https://philippark0203.itch.io/midterm-milestone-2
 https://github.com/ppark3/Midterm-Project
 
