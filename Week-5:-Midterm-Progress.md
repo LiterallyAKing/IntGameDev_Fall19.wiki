@@ -61,7 +61,7 @@ Hank Feng:
 
 Stephanie Farn: 
 
-Ethan Zarov:  https://ethanz.itch.io/dreamfall
+Ethan Zarov:  https://ethanz.itch.io/midtermprototype
 
 Dayoon Lee: 
 
