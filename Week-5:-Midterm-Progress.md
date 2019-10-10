@@ -28,7 +28,7 @@ Example Finished Projects (these all took ~a month to make)
 ### iterate on your midterm prototype: start prototyping content / level / game world
 - finish your movement / input tuning; if you haven't prototyped all your mechanics, ASK FOR HELP ASAP
 - make a more complicated test level / game world now
-- start modeling the most important game-critical meshes in Maya now
+- start modeling the most important game-critical meshes in Blender now
 - don't forget to push / update your GitHub repo! 
      - you just need to commit and push... see the [git guide](https://github.com/LiterallyAKing/IntGameDev_Fall19/blob/master/GitHub%20%2B%20Unity%20%2B%20SourceTree%2C%20Part%201.pdf)for help
      - to **avoid losing credit on homework, you must push to your GitHub** anytime between Oct 3 - Oct 9
