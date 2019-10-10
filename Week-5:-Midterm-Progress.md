@@ -38,6 +38,8 @@ add links to (1) WebGL prototype, (2) your GitHub repo
 ***
 
 Arjun Jaishankar: 
+https://github.com/Arjunj99/InterDevelopmentMidterm/tree/master/InterDev%20-%201
+https://asj397.itch.io/interdev-midtern
 
 Jordan Grayson:
 
