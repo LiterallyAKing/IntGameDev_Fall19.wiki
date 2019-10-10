@@ -41,7 +41,8 @@ Arjun Jaishankar:
 https://github.com/Arjunj99/InterDevelopmentMidterm/tree/master/InterDev%20-%201
 https://asj397.itch.io/interdev-midtern
 
-Jordan Grayson:
+Jordan Grayson: https://jordangrayson.itch.io/intrdev-midterm-prototypes
+https://github.com/jrdngrysn/IntrDevMidterm
 
 Philip Park:
 https://philippark0203.itch.io/midterm-milestone-2
