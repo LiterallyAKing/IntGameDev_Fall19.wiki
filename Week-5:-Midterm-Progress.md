@@ -50,7 +50,8 @@ https://github.com/ppark3/Midterm-Project
 
 Santiago Fernández: 
 
-Chloe Ju:
+Chloe Ju:https://chloeju.itch.io/gamedev-wk6
+https://github.com/ChloeJu/gameDev_Midterm
 
 Gabi Dias: 
 
