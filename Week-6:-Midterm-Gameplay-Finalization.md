@@ -1,0 +1,16 @@
+# week 6, midterm milestone 3 due Oct 17
+
+### devlog 6, read ["10 Things I Learned In One Year Of Keeping a Devlog" by J. Kyle Pittman](https://gunmetalarcadia.com/wordpress/10-things-i-learned-in-one-year-of-keeping-a-devlog/)
+- which of those 10 things resonates with you? why?
+- write a 100-150 word devlog entry about your midterm project
+- what did you do last week?
+- what are you going to do next? do you have any concerns?
+- how do you feel about your progress so far?
+
+### iterate on midterm prototype: GAMEPLAY COMPLETE
+- your midterm project should be "gameplay complete", we should be able to complete or finish your game (or win/lose)
+- it's OK if it's ugly, but it must be FUNCTIONAL!
+
+***
+add links to (1) WebGL prototype, (2) your GitHub repo
+***
