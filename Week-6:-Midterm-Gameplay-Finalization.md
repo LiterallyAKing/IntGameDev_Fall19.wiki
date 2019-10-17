@@ -22,5 +22,7 @@ Gabi Dias: https://sskelpie.itch.io/midterm-project / https://github.com/SSKelpi
 
 Jordan Grayson: https://jordangrayson.itch.io/intrdev-midterm-prototypes / https://github.com/jrdngrysn/IntrDevMidterm
 
+Chloe Ju: https://chloeju.itch.io/gamedev-wk7 https://github.com/ChloeJu/gameDev_Midterm
+
 Philip Park: https://philippark0203.itch.io/midterm-milestone-3
 https://github.com/ppark3/Midterm-Project
