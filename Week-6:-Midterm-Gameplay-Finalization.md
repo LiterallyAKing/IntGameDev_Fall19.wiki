@@ -26,3 +26,6 @@ Chloe Ju: https://chloeju.itch.io/gamedev-wk7 https://github.com/ChloeJu/gameDev
 
 Philip Park: https://philippark0203.itch.io/midterm-milestone-3
 https://github.com/ppark3/Midterm-Project
+
+Santiago Fernandez: https://sanfer.itch.io/prototype-midterm
+https://github.com/SantiagoFer220/HikingMidterm
