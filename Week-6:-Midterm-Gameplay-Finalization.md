@@ -21,3 +21,6 @@ Alekai McAdam: https://alekaim.itch.io/midterm-prototype-2 / https://github.com/
 Gabi Dias: https://sskelpie.itch.io/midterm-project / https://github.com/SSKelpie/Midterm_Project_Fall19
 
 Jordan Grayson: https://jordangrayson.itch.io/intrdev-midterm-prototypes / https://github.com/jrdngrysn/IntrDevMidterm
+
+Philip Park: https://philippark0203.itch.io/midterm-milestone-3
+https://github.com/ppark3/Midterm-Project
