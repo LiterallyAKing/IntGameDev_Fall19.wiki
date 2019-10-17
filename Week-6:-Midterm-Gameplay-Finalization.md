@@ -29,3 +29,6 @@ https://github.com/ppark3/Midterm-Project
 
 Santiago Fernandez: https://sanfer.itch.io/prototype-midterm
 https://github.com/SantiagoFer220/HikingMidterm
+
+Hank Feng: https://hank-feng.itch.io/autobiography
+https://github.com/hankf007/usethisauto
