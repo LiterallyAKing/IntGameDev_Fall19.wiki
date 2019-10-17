@@ -14,3 +14,5 @@
 ***
 add links to (1) WebGL prototype, (2) your GitHub repo
 ***
+
+Alekai McAdam: https://alekaim.itch.io/midterm-prototype-2 / https://github.com/atmcadam17/game-dev-midterm
