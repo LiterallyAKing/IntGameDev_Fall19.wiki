@@ -19,3 +19,5 @@ Arjun Jaishankar: https://asj397.itch.io/interdev-midtern  /  https://github.com
 Alekai McAdam: https://alekaim.itch.io/midterm-prototype-2 / https://github.com/atmcadam17/game-dev-midterm
 
 Gabi Dias: https://sskelpie.itch.io/midterm-project / https://github.com/SSKelpie/Midterm_Project_Fall19
+
+Jordan Grayson: https://jordangrayson.itch.io/intrdev-midterm-prototypes / https://github.com/jrdngrysn/IntrDevMidterm
