@@ -1,4 +1,4 @@
-# WEEK 8 HOMEWORK, due Sept 31
+# WEEK 8 HOMEWORK, due Oct 31
 
 ### devlog 8, read 10PRINT ch 25 "PORTS TO OTHER PLATFORMS" (free PDF at http://10print.org)
 respond with 100-ish words
