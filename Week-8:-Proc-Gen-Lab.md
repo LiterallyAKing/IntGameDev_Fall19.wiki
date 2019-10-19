@@ -9,7 +9,7 @@ respond with 100-ish words
 ### procedural generation tech demo
 - go to https://github.com/radiatoryang/nyu_vlambeerLab
 - FORK the repo to your account, then CLONE your fork to your laptop (copy the ".git" URL next to the green button, select "File > Clone Repository" in Sublime Merge and paste the URL)
-- open the project folder in Unity, open Assets/scripts/Pathmaker.cs, read the instructions! [example from a prior year](https://rahuljoshi.itch.io/floor-generator?secret=dadn6bQ43QKOu0uNqd101Cayw)
+- open the project folder in Unity, open Assets/scripts/Pathmaker.cs, read the instructions!
 - Any art you use must come from the [NYPL Digital Collection](https://digitalcollections.nypl.org/collections/lane/collections-for-designers)
 
 ***
