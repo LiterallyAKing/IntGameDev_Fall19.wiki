@@ -8,6 +8,7 @@
 * [Week 5: Midterm Progress](https://github.com/LiterallyAKing/IntGameDev_Fall19/wiki/Week-5:-Midterm-Progress)
 * [Week 6: Midterm Gameplay](https://github.com/LiterallyAKing/IntGameDev_Fall19/wiki/Week-6:-Midterm-Gameplay-Finalization)
 * [Week 7: Midterm Due!](https://github.com/LiterallyAKing/IntGameDev_Fall19/wiki/Week-7:-Midterm!)
+* [Week 8: Proc Gen Lab](https://github.com/LiterallyAKing/IntGameDev_Fall19/wiki/Week-8:-Proc-Gen-Lab)
 
 # FAQ
 [Git & Sourcetree Guide](https://github.com/LiterallyAKing/IntGameDev_Fall19/blob/master/GitHub%20%2B%20Unity%20%2B%20SourceTree%2C%20Part%201.pdf)
