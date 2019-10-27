@@ -33,5 +33,8 @@ https://github.com/SantiagoFer220/HikingMidterm
 Hank Feng: https://hank-feng.itch.io/autobiography
 https://github.com/hankf007/usethisauto
 
+Stephanie Farn: https://sfarn.itch.io/midterm-gameplay
+https://github.com/sfarn/Intemmediate-Gamedev-Midterm.git
+
 Geneva Heyward: https://gensuta.itch.io/p3rs0n4
 https://github.com/gensuta/IntGameDev19Midterm
