@@ -34,7 +34,7 @@ Chloe Ju:
 
 Dayoon Lee: 
 
-Alekai McAdam: 
+Alekai McAdam: https://alekaim.itch.io/level-generator
 
 Philip Park: 
 
