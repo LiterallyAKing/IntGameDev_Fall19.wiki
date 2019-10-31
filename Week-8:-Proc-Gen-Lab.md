@@ -36,6 +36,6 @@ Dayoon Lee:
 
 Alekai McAdam: https://alekaim.itch.io/level-generator
 
-Philip Park: 
+Philip Park: https://philippark0203.itch.io/gengen
 
 Ethan Thomas Zarov: 
