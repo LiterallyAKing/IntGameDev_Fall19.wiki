@@ -30,7 +30,7 @@ Geneva Heyward: https://gensuta.itch.io/gen-erator
 
 Arjun Jaishankar: https://asj397.itch.io/assignment-8
 
-Chloe Ju: 
+Chloe Ju: https://chloeju.itch.io/procgen Can't build webGL so use downloadable
 
 Dayoon Lee: https://dayoon.itch.io/hallodungeen
 
