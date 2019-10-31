@@ -26,7 +26,7 @@ Santiago Olivier Fernandez:
 
 Jordan Trevor Grayson: https://jordangrayson.itch.io/palacegen
 
-Geneva Heyward: 
+Geneva Heyward: https://gensuta.itch.io/gen-erator
 
 Arjun Jaishankar: 
 
