@@ -22,7 +22,7 @@ Stephanie Mai Farn:
 
 Hank Feng: https://hank-feng.itch.io/map-generator
 
-Santiago Olivier Fernandez: 
+Santiago Olivier Fernandez: https://sanfer.itch.io/procedural-generation
 
 Jordan Trevor Grayson: https://jordangrayson.itch.io/palacegen
 
