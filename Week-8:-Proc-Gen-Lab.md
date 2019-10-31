@@ -24,7 +24,7 @@ Hank Feng:
 
 Santiago Olivier Fernandez: 
 
-Jordan Trevor Grayson: 
+Jordan Trevor Grayson: https://jordangrayson.itch.io/palacegen
 
 Geneva Heyward: 
 
