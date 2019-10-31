@@ -16,7 +16,7 @@ respond with 100-ish words
 paste links to itch.io WebGL player:
 ***
 
-Gabi Dias: 
+Gabi Dias: https://sskelpie.itch.io/week-8-proc-gen-lab
 
 Stephanie Mai Farn: 
 
