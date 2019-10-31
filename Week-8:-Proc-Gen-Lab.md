@@ -20,7 +20,7 @@ Gabi Dias: https://sskelpie.itch.io/week-8-proc-gen-lab
 
 Stephanie Mai Farn: 
 
-Hank Feng: 
+Hank Feng: https://hank-feng.itch.io/map-generator
 
 Santiago Olivier Fernandez: 
 
