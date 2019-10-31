@@ -28,7 +28,7 @@ Jordan Trevor Grayson: https://jordangrayson.itch.io/palacegen
 
 Geneva Heyward: https://gensuta.itch.io/gen-erator
 
-Arjun Jaishankar: 
+Arjun Jaishankar: https://asj397.itch.io/assignment-8
 
 Chloe Ju: 
 
