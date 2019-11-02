@@ -1,4 +1,4 @@
-# WEEK 9 HOMEWORK, due Nov 7
+# WEEK 9 HOMEWORK, due Nov 5
 
 ## devlog 9: ["What Do Prototypes Prototype?"](http://blogs.ischool.berkeley.edu/ict4se/files/2010/09/Prototypes_prototype.pdf) read this paper by Apple engineers  and respond with ~100 words:
 - what type of prototype is example 2, and why? what type of prototype is example 10, and why? what kind of prototype are you making for the final project, and why?
