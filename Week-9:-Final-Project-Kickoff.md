@@ -19,3 +19,5 @@ Alekai McAdam, Philip Park, and Geneva Heyward: https://github.com/ppark3/Interm
 Santiago Fernandez, Chloe Ju and Gabi Dias: https://github.com/SantiagoFer220/AloneInTheDark
 
 Arjun Jaishankar, Hank Feng and Stephanie Farn: https://github.com/Arjunj99/Sonic_R_Final
+
+Ethan Zarov, Dayoon Lee, Jordan Grayson: https://github.com/dynopa/GTA-Clone
