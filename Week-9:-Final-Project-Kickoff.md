@@ -17,3 +17,5 @@ each group: please link to your NEW GitHub repo below!
 Alekai McAdam, Philip Park, and Geneva Heyward: https://github.com/ppark3/IntermediateGameDevFinal
 
 Santiago Fernandez, Chloe Ju and Gabi Dias: https://github.com/SantiagoFer220/AloneInTheDark
+
+Arjun Jaishankar, Hank Feng and Stephanie Farn: https://github.com/Arjunj99/Sonic_R_Final
