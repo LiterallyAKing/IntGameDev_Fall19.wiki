@@ -13,3 +13,5 @@
 ***
 each group: please link to your NEW GitHub repo below!
 ***
+
+Alekai McAdam, Philip Park, and Geneva Heyward: https://github.com/ppark3/IntermediateGameDevFinal
