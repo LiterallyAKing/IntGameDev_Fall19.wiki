@@ -15,3 +15,5 @@ each group: please link to your NEW GitHub repo below!
 ***
 
 Alekai McAdam, Philip Park, and Geneva Heyward: https://github.com/ppark3/IntermediateGameDevFinal
+
+Santiago Fernandez, Chloe Ju and Gabi Dias: https://github.com/SantiagoFer220/AloneInTheDark
