@@ -21,3 +21,4 @@ each group: please link to your NEW GitHub repo below!
 ***
 
 Dayoon, Ethan, Jordan: https://github.com/dynopa/GTA-InterDevFInal
+Geneva, Philip and Alekai: https://github.com/ppark3/IntermediateGameDevFinal
