@@ -1,4 +1,4 @@
-##Merging Summary
+## Merging Summary
 When merging branches, some confusion can arise which branch is actually "mine" and which is "theirs." With a pull-merge, this is straightforward:
 
 Use mine if you want to keep YOUR changes.
