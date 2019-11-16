@@ -1,0 +1,15 @@
+## Week 11, Final milestone 3, due Nov 21
+
+### get core gameplay / features implemented!
+
+### prepare for code review!
+- comment all of your code, be ready to explain what your code does
+
+### devlog 11
+for this devlog, you can choose:
+- OPTION A: regular devlog entry... what tasks did you complete over this past week, what are you aiming to do next, and how do you feel about your progress / project?
+- OPTION B: code review prep... summarize what each of your C# scripts does, and how the different C# scripts interact during the game (do you have any manager scripts? which scripts activate other scripts?)
+
+***
+link to (1) a PULL REQUEST you made for your branch between Nov 14-21, (2) your devlog
+***
