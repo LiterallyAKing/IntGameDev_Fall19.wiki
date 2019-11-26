@@ -13,6 +13,8 @@ for this devlog, you can choose:
 ***
 link to (1) a PULL REQUEST you made for your branch between Nov 14-21, (2) your devlog
 ***
+Gabi, Santiago, Chloe: https://github.com/SantiagoFer220/AloneInTheDark/commit/a3d8541d304e83864dc1ca481b06abbda33aeabf
+
 Jordan, Ethan, Dayoon: https://github.com/dynopa/GTA-InterDevFInal/pull/1
 
 Arjun, Hank, Stephanie: https://github.com/Arjunj99/Sonic_R_Final/commit/e6ace384456006844edd1009d98cac729217c07c
