@@ -13,6 +13,7 @@
 * [Week 9: Final Kickoff](https://github.com/LiterallyAKing/IntGameDev_Fall19/wiki/Week-9:-Final-Project-Kickoff)
 * [Week 10: Final Prelim](https://github.com/LiterallyAKing/IntGameDev_Fall19/wiki/Week-10:-Final-Project-Prelim-Work)
 * [Week 11: Milestone 3](https://github.com/LiterallyAKing/IntGameDev_Fall19/wiki/Week-11:-Final-Project-Milestone)
+* [Week 13: Milestone 5](https://github.com/LiterallyAKing/IntGameDev_Fall19/wiki/Week-13:-Final-Project-Milestone5)
 
 # FAQ
 [Git & Sourcetree Guide](https://github.com/LiterallyAKing/IntGameDev_Fall19/blob/master/GitHub%20%2B%20Unity%20%2B%20SourceTree%2C%20Part%201.pdf)
