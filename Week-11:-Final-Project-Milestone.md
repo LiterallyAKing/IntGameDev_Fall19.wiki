@@ -18,3 +18,5 @@ Gabi, Santiago, Chloe: https://github.com/SantiagoFer220/AloneInTheDark/commit/a
 Jordan, Ethan, Dayoon: https://github.com/dynopa/GTA-InterDevFInal/pull/1
 
 Arjun, Hank, Stephanie: https://github.com/Arjunj99/Sonic_R_Final/commit/e6ace384456006844edd1009d98cac729217c07c
+
+ Alekai, Geneva, and Philip: https://github.com/ppark3/IntermediateGameDevFinal/pull/1
