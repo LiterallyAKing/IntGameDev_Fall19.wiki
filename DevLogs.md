@@ -27,4 +27,4 @@ Alekai McAdam: https://alekaim.itch.io/int-game-devlog
 
 Philip Park: https://philippark0203.itch.io/my-intermediate-game-devlog
 
-Ethan Thomas Zarov:  
+Ethan Thomas Zarov:  https://ethanz.itch.io/intermediatedevlog/devlog/
