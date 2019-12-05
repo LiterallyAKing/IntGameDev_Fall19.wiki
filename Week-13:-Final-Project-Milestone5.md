@@ -12,3 +12,5 @@
 ***
 link to (1) a PULL REQUEST you made for your branch between Nov 27-Dec 2, (2) your devlog
 ***
+
+Jordan, Dayoon, Ethan: https://github.com/dynopa/GTA-InterDevFInal/pull/5 
