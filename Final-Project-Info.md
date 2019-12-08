@@ -38,7 +38,7 @@
 	- hint: get OBS, build your game, set Window Source to your game, click "Start Recording", play for a few minutes, then upload the file to youtube... [tutorials here](https://www.google.com/search?q=how+to+record+a+game+with+obs)
 - **PASTE A LINK TO THE FINAL PROJECT ITCH IO PAGE BELOW!**
 
-### 2. documentation (1 per person), submit via **TBD**
+### 2. documentation (1 per person), submit via Email to me
 - 1 link to some code you wrote on GitHub... this should be something substantial and shipped in the game; if you need to explain your authorship, please write a sentence or two; if I find out you copy-and-pasted rando code without any modification or understanding, then I will be bummed and lower your grade
 - 1 image of a model you made in Blender, with wireframe overlay enabled
 - 1 link to a page on your final project github wiki -- documentation that you wrote!
