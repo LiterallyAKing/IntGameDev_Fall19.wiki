@@ -18,7 +18,7 @@ paste links to itch.io WebGL player:
 
 Gabi Dias: https://sskelpie.itch.io/week-8-proc-gen-lab
 
-Stephanie Mai Farn: 
+Stephanie Mai Farn: https://sfarn.itch.io/map-generation
 
 Hank Feng: https://hank-feng.itch.io/map-generator
 
