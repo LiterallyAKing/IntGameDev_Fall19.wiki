@@ -55,4 +55,6 @@ Jordan, Ethan, Dayoon: https://jordangrayson.itch.io/city-rampage
 Alekai, Geneva, Philip: https://gensuta.itch.io/creature-cam
 
 Arjun, Hank, Stephanie: https://asj397.itch.io/island-destination
+
+Gabi, Santiago, Chloe: https://sskelpie.itch.io/by-yourself-in-the-shadows
 ***
